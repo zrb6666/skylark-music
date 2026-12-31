@@ -16,7 +16,7 @@
       <SearchInput />
     </div>
     <div :class="$style.right">
-      <div v-if="appSetting['common.controlBtnPosition'] == 'left'" :class="$style.logo">LX MUSIC</div>
+      <div v-if="appSetting['common.controlBtnPosition'] == 'left'" :class="$style.logo">云雀音乐</div>
       <ControlBtns v-else />
     </div>
   </div>

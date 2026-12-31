@@ -1,6 +1,6 @@
 import { httpGet } from './request'
 
-const REPO = 'zrb6666/lx-music-netease'
+const REPO = 'zrb6666/skylark-music'
 const BRANCH = 'main'
 
 const address = [

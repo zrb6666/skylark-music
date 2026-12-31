@@ -10,8 +10,8 @@ const afterPack = require('./build-after-pack')
 * @see https://www.electron.build/configuration/configuration
 */
 const options = {
-  appId: 'com.lxmusic.desktop',
-  productName: 'LX Music',
+  appId: 'com.skylark.music.desktop',
+  productName: 'Skylark Music',
   copyright: 'Copyright © 2026 zrb6666',
   // 复用本地已安装的 Electron 运行时，跳过重新下载
   electronDist: path.resolve(__dirname, '../node_modules/electron/dist'),
@@ -56,7 +56,7 @@ const options = {
     {
       provider: 'github',
       owner: 'zrb6666',
-      repo: 'lx-music-netease',
+      repo: 'skylark-music',
     },
   ],
 }
@@ -75,8 +75,8 @@ const winOptions = {
     language: '2052',
     allowToChangeInstallationDirectory: true,
     // differentialPackage: true,
-    shortcutName: 'LX Music',
-    uninstallDisplayName: 'LX Music',
+    shortcutName: '云雀音乐',
+    uninstallDisplayName: '云雀音乐',
   },
 }
 /**
@@ -185,7 +185,7 @@ const createTarget = {
   win(arch, packageType) {
     switch (packageType) {
       case 'setup':
-        winOptions.artifactName = `LX-Music-Setup-v\${version}-${arch}.\${ext}`
+        winOptions.artifactName = `Skylark-Music-Setup-v\${version}-${arch}.\${ext}`
         return {
           buildOptions: { win: ['nsis'] },
           options: winOptions,

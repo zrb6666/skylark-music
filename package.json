@@ -1,8 +1,8 @@
 {
-  "name": "lx-music-netease",
-  "version": "1.0.0",
-  "description": "基于 LX Music 的网易云风格桌面音乐播放器",
-  "productName": "LX Music",
+  "name": "skylark-music",
+  "version": "1.1.0",
+  "description": "云雀音乐 —— 基于 LX Music 二次开发的网易云风格桌面音乐播放器",
+  "productName": "Skylark Music",
   "main": "./dist/main.js",
   "scripts": {
     "pack": "node build-config/pack.js && npm run pack:win:setup:x64",
@@ -77,21 +77,21 @@
   },
   "macLanguagesInfoPlistStrings": {
     "en": {
-      "CFBundleDisplayName": "LX Music",
-      "CFBundleName": "LX Music"
+      "CFBundleDisplayName": "Skylark Music",
+      "CFBundleName": "Skylark Music"
     },
     "zh_CN": {
-      "CFBundleDisplayName": "LX Music",
-      "CFBundleName": "LX Music"
+      "CFBundleDisplayName": "Skylark Music",
+      "CFBundleName": "Skylark Music"
     },
     "zh_TW": {
-      "CFBundleDisplayName": "LX Music",
-      "CFBundleName": "LX Music"
+      "CFBundleDisplayName": "Skylark Music",
+      "CFBundleName": "Skylark Music"
     }
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zrb6666/lx-music-netease.git"
+    "url": "git+https://github.com/zrb6666/skylark-music.git"
   },
   "keywords": [
     "music-player",
@@ -104,9 +104,9 @@
   },
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/zrb6666/lx-music-netease/issues"
+    "url": "https://github.com/zrb6666/skylark-music/issues"
   },
-  "homepage": "https://github.com/zrb6666/lx-music-netease#readme",
+  "homepage": "https://github.com/zrb6666/skylark-music#readme",
   "devDependencies": {
     "@tsconfig/recommended": "^1.0.14",
     "@types/better-sqlite3": "^7.6.13",

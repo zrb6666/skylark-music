@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/icon.png" width="120" alt="LX Music" />
+  <img src="docs/icon.png" width="120" alt="云雀音乐 Skylark Music" />
 </p>
 
-<h1 align="center">LX Music · 网易云风格改版</h1>
+<h1 align="center">云雀音乐 · Skylark Music</h1>
 
-<p align="center">基于 <a href="https://github.com/lyswhut/lx-music-desktop">LX Music（lx-music-desktop）</a> v2.12.7 修改的桌面音乐播放器，界面与交互参考网易云音乐重做，核心功能完整保留。</p>
+<p align="center">基于 <a href="https://github.com/lyswhut/lx-music-desktop">LX Music（lx-music-desktop）</a> v2.12.7 二次开发的桌面音乐播放器，界面与交互参考网易云音乐重做，核心功能完整保留。</p>
 
 ![发现音乐](docs/screenshots/01-discover.png)
 
@@ -15,7 +15,7 @@
 - **播放列表抽屉**：拖拽调整播放顺序（主队列与稍后播放）、行内快捷操作、右键菜单（立即播放 / 下一首播放 / 置顶 / 上移 / 下移 / 移到底部 / 在列表中定位 / 移除）、清空稍后播放。
 - **播放体验**：全宽播放条 + 旋转封面、歌词页旋转黑胶唱片、收藏按钮与「我喜欢的音乐」双向同步。
 - **核心功能齐全**：多音源搜索（含联想）、歌单、排行榜、我的列表、下载管理、歌词与评论、桌面歌词、自定义音源、数据同步、设置项。
-- **全新品牌**：红色黑胶徽标 Logo 与应用图标。
+- **独立品牌**：云雀音乐红色黑胶徽标 Logo 与应用图标，独立应用标识与数据目录。
 
 ## 界面预览
 
@@ -37,12 +37,12 @@
 
 ## 下载与安装
 
-前往 [Releases](https://github.com/zrb6666/lx-music-netease/releases) 下载安装包：
+前往 [Releases](https://github.com/zrb6666/skylark-music/releases) 下载安装包：
 
-- `LX-Music-Setup-v1.0.0-x64.exe`：Windows 10/11 x64 安装版，支持自选安装目录，自动创建桌面与开始菜单快捷方式。
+- `Skylark-Music-Setup-v1.1.0-x64.exe`：Windows 10/11 x64 安装版，支持自选安装目录，自动创建桌面与开始菜单快捷方式。
 - 安装包未做代码签名，首次运行若被 SmartScreen 拦截，选择「更多信息 → 仍要运行」即可。
 
-> 本版本使用独立的应用标识与数据目录（`%APPDATA%\LX Music`），不会读取或覆盖原版 LX Music 的配置与歌单。
+> 本软件使用独立的应用标识与数据目录（`%APPDATA%\Skylark Music`），不会读取或覆盖 LX Music 原版的配置与歌单。
 
 ## 构建
 
@@ -86,6 +86,11 @@ publish/           版本信息（更新检查）与更新日志
 docs/              README 使用的图标与界面截图
 ```
 
+## 二次开发说明
+
+- 本项目是 LX Music 的二次开发版本：在原版代码基础上重做界面（网易云音乐风格）、新增发现音乐页与播放列表抽屉（拖拽排序 / 右键菜单 / 稍后播放管理），并更换品牌为云雀音乐（Skylark Music）。
+- 与原版的主要差异集中在 `src/renderer` 的界面层、`src/common/theme`、`build-config` 打包配置与 `publish` 版本信息，播放内核、音源 SDK 等核心逻辑与上游保持一致，便于跟随上游更新。
+
 ## 说明
 
 - 本项目仅用于学习交流；音乐数据来自各在线音乐平台公开接口，版权归原平台所有，请勿用于商业用途。
@@ -94,5 +99,5 @@ docs/              README 使用的图标与界面截图
 
 ## 致谢与许可
 
-- 原版：[lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop)（LX Music，作者 落雪无痕），遵循 [Apache License 2.0](LICENSE)。
-- 本改版在原有代码基础上重做界面并新增发现音乐页、播放列表抽屉与排序能力，作者 [zrb6666](https://github.com/zrb6666)。
+- 原版：[lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop)（LX Music，作者 落雪无痕），遵循 [Apache License 2.0](LICENSE)，本项目延续该许可证并向原作者致谢。
+- 二次开发与界面重做：[zrb6666](https://github.com/zrb6666)。

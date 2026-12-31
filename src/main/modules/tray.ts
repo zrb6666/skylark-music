@@ -327,7 +327,7 @@ const setLyric = (lyricLineText?: string) => {
   }
 }
 
-const defaultTip = 'LX Music'
+const defaultTip = '云雀音乐'
 const setTip = () => {
   if (!tray) return
 

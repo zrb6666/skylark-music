@@ -3,10 +3,10 @@ dt#about {{ $t('setting__about') }}
 dd
   .p.small
     | 本软件完全免费，代码已开源。开源地址：
-    span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/lx-music-netease#readme')") https://github.com/zrb6666/lx-music-netease
+    span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/skylark-music#readme')") https://github.com/zrb6666/skylark-music
   .p.small
     | 最新版下载地址：
-    span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/lx-music-netease/releases')") GitHub Releases
+    span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/skylark-music/releases')") GitHub Releases
   .p.small
     | 软件的常见问题可转至：
     span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://lyswhut.github.io/lx-music-doc/desktop/faq')") 桌面版常见问题
@@ -17,7 +17,7 @@ dd
     | 地阅读常见问题后，
   .p.small
     | 仍有问题可到&nbsp;GitHub&nbsp;
-    span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/lx-music-netease/issues?q=is%3Aissue+')") 提交&nbsp;Issue
+    span.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/skylark-music/issues?q=is%3Aissue+')") 提交&nbsp;Issue
     | 。
   br
   .p.small 由于软件开发的初衷仅是为了对新技术的学习与研究，因此软件直至停止维护都将会一直保持纯净。
@@ -32,7 +32,7 @@ dd
     | 你已签署本软件的
     base-btn(min @click="handleShowPact") 许可协议
     | ，协议的在线版本在
-    strong.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/lx-music-netease#项目协议')") 这里
+    strong.hover.underline(:aria-label="$t('setting__click_open')" @click="openUrl('https://github.com/zrb6666/skylark-music#项目协议')") 这里
     | 。
   br
 

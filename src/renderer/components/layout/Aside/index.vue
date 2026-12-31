@@ -2,7 +2,7 @@
   <div :class="[$style.aside, { [$style.fullscreen]: isFullscreen }]">
     <ControlBtns v-if="appSetting['common.controlBtnPosition'] == 'left'" />
     <div :class="$style.brand">
-      <svg :class="$style.logo" viewBox="0 0 44 44" role="img" aria-label="LX MUSIC">
+      <svg :class="$style.logo" viewBox="0 0 44 44" role="img" aria-label="云雀音乐">
         <defs>
           <radialGradient id="lx-brand-bg" cx="30%" cy="24%" r="86%">
             <stop offset="0%" stop-color="#ff6a5f" />
@@ -28,12 +28,12 @@
         <circle cx="22" cy="22" r="1.7" fill="#fff" />
       </svg>
       <div :class="$style.brandText">
-        <span :class="$style.brandName">LX MUSIC</span>
+        <span :class="$style.brandName">云雀音乐</span>
         <span :class="$style.brandDesc">发现好音乐</span>
       </div>
     </div>
     <NavBar />
-    <div :class="$style.version">LX MUSIC · 网易云风格</div>
+    <div :class="$style.version">云雀音乐 · 网易云风格改版</div>
   </div>
 </template>
 

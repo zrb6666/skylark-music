@@ -14,7 +14,7 @@
           {{ title || '未在播放' }}
         </div>
         <div :class="$style.status">
-          <span :class="$style.singer">{{ musicInfo.singer || statusText || 'LX Music · 发现好音乐' }}</span>
+          <span :class="$style.singer">{{ musicInfo.singer || statusText || '云雀音乐 · 发现好音乐' }}</span>
           <span v-if="musicInfo.singer && statusText" :class="$style.statusText">{{ statusText }}</span>
         </div>
       </div>
