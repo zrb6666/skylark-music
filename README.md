@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/icon.png" width="120" alt="云雀音乐 Skylark Music" />
+  <img src="docs/icon.png" width="120" alt="Skylark Music" />
 </p>
 
-<h1 align="center">云雀音乐 · Skylark Music</h1>
+<h1 align="center">Skylark Music · Skylark Music</h1>
 
 <p align="center">基于 <a href="https://github.com/lyswhut/lx-music-desktop">LX Music（lx-music-desktop）</a> v2.12.7 二次开发的桌面音乐播放器，界面与交互参考网易云音乐重做，核心功能完整保留。</p>
 
@@ -15,7 +15,7 @@
 - **播放列表抽屉**：拖拽调整播放顺序（主队列与稍后播放）、行内快捷操作、右键菜单（立即播放 / 下一首播放 / 置顶 / 上移 / 下移 / 移到底部 / 在列表中定位 / 移除）、清空稍后播放。
 - **播放体验**：全宽播放条 + 旋转封面、歌词页旋转黑胶唱片、收藏按钮与「我喜欢的音乐」双向同步。
 - **核心功能齐全**：多音源搜索（含联想）、歌单、排行榜、我的列表、下载管理、歌词与评论、桌面歌词、自定义音源、数据同步、设置项。
-- **独立品牌**：云雀音乐红色黑胶徽标 Logo 与应用图标，独立应用标识与数据目录。
+- **独立品牌**：Skylark Music红色黑胶徽标 Logo 与应用图标，独立应用标识与数据目录。
 
 ## 界面预览
 
@@ -88,7 +88,7 @@ docs/              README 使用的图标与界面截图
 
 ## 二次开发说明
 
-- 本项目是 LX Music 的二次开发版本：在原版代码基础上重做界面（网易云音乐风格）、新增发现音乐页与播放列表抽屉（拖拽排序 / 右键菜单 / 稍后播放管理），并更换品牌为云雀音乐（Skylark Music）。
+- 本项目是 LX Music 的二次开发版本：在原版代码基础上重做界面（网易云音乐风格）、新增发现音乐页与播放列表抽屉（拖拽排序 / 右键菜单 / 稍后播放管理），并更换品牌为Skylark Music（Skylark Music）。
 - 与原版的主要差异集中在 `src/renderer` 的界面层、`src/common/theme`、`build-config` 打包配置与 `publish` 版本信息，播放内核、音源 SDK 等核心逻辑与上游保持一致，便于跟随上游更新。
 
 ## 说明
