@@ -1,7 +1,7 @@
 {
   "name": "skylark-music",
   "version": "1.1.0",
-  "description": "云雀音乐 —— 基于 LX Music 二次开发的网易云风格桌面音乐播放器",
+  "description": "Skylark Music —— 基于 LX Music 二次开发的网易云风格桌面音乐播放器",
   "productName": "Skylark Music",
   "main": "./dist/main.js",
   "scripts": {
